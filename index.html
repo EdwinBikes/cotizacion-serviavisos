@@ -57,7 +57,12 @@ section{min-height:88vh;display:flex;flex-direction:column;justify-content:cente
 .bottom-tabs{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:80;display:none;gap:8px;padding:9px;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 36px rgba(0,0,0,.18);backdrop-filter:blur(16px);width:min(760px,calc(100% - 36px))}
 #proposal:not(.hidden) .bottom-tabs{display:flex}
 .bottom-tabs .tab{flex:1;white-space:nowrap}
-#proposal:not(.hidden) .panel:last-of-type section:last-child{padding-bottom:120px}
+/* Reserva espacio real para que la barra fija no tape el final del contenido */
+#proposal{padding-bottom:calc(112px + env(safe-area-inset-bottom))}
+#proposal:not(.hidden) .panel section:last-child{padding-bottom:44px}
+#proposal:not(.hidden)>section{padding-bottom:56px}
+.bottom-tabs{bottom:calc(14px + env(safe-area-inset-bottom));}
+.bottom-tabs .tab{min-width:0;white-space:normal;line-height:1.25;text-align:center}
 .panel{display:none}.panel.active{display:block;animation:appear .45s ease both}
 @keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 .card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
@@ -89,7 +94,8 @@ footer{text-align:center;padding:25px;color:var(--muted);font-size:13px;position
 @media(max-width:760px){
  .bottom-tabs{bottom:8px;width:calc(100% - 16px);gap:4px;padding:6px;border-radius:13px}
  .bottom-tabs .tab{white-space:normal;line-height:1.2;font-size:10px;padding:9px 5px}
- #proposal:not(.hidden) .panel:last-of-type section:last-child{padding-bottom:135px}
+ #proposal{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
+ .bottom-tabs{bottom:calc(8px + env(safe-area-inset-bottom));}
  section{padding:68px 5vw;min-height:unset}.hero{min-height:100vh}
  #drone{width:46vw;height:180px;right:-5vw;top:18%;opacity:.17}
  #sectionNav{display:none}
