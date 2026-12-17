@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17131d">
+<title>Heaven Spa · Propuesta de contenido digital | Visual Sky Verse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#17131d;--panel:#211b28;--panel2:#2a2231;--ink:#f7f0f4;--muted:#c2b4c1;--rose:#e8a9bb;--gold:#d8c19b;--line:#574657;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.65 "DM Sans",sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 80% 15%,#57384c66,transparent 40%),radial-gradient(ellipse at 5% 70%,#8a627733,transparent 38%)}
+#progress{position:fixed;z-index:99;inset:0 0 auto;height:3px;background:#ffffff20}#progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--rose),var(--gold))}
+nav{position:fixed;z-index:80;top:0;left:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:16px 5vw;background:#17131dcc;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}
+.brand{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:700}.brand b{color:var(--rose)}nav a{color:var(--muted);text-decoration:none;font-size:12px;margin-left:22px}nav a:hover{color:var(--rose)}
+section{padding:110px 6vw;position:relative}.wrap{max-width:var(--max);margin:auto}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding-top:140px;background:linear-gradient(180deg,#17131d77,#17131dee),url("https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=2200&q=85") center/cover fixed}
+.kicker{color:var(--rose);text-transform:uppercase;letter-spacing:.24em;font-size:11px;font-weight:700}.hero h1{font:600 clamp(54px,9vw,112px)/.98 "Playfair Display",serif;letter-spacing:-.045em;margin:24px 0}.hero h1 em{color:var(--rose);font-weight:500}.hero p{max-width:660px;margin:0 auto 28px;color:#e7dce4;font-size:clamp(16px,2vw,20px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--rose);border-radius:999px;padding:13px 23px;color:#241923;background:var(--rose);font-weight:700;text-decoration:none;font-size:13px;transition:.3s}.btn:hover{transform:translateY(-4px);box-shadow:0 12px 35px #e8a9bb33}.btn.ghost{background:transparent;color:var(--ink);border-color:#ffffff55}
+.hero .btn{margin:5px}.scrollhint{margin-top:65px;color:#cbbdc9;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+h2{font:600 clamp(38px,6vw,68px)/1.04 "Playfair Display",serif;letter-spacing:-.03em;margin:15px 0 20px}h2 em{color:var(--rose);font-weight:500}h3{font:600 25px/1.15 "Playfair Display",serif;margin:0 0 12px}.intro{max-width:680px;color:var(--muted);font-size:18px}.center{text-align:center}.center .intro{margin-inline:auto}
+.section-no{font-size:11px;color:var(--gold);letter-spacing:.22em;text-transform:uppercase}
+.reveal{opacity:0;transform:translateY(42px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:translateY(0)}.zoom{opacity:0;transform:scale(.82);transition:opacity .9s ease,transform .9s cubic-bezier(.16,1,.3,1)}.zoom.visible{opacity:1;transform:scale(1)}
+.statement{padding:80px 6vw;background:linear-gradient(120deg,#352737,#211b28);border-block:1px solid #ffffff12;text-align:center}.statement p{font:500 clamp(25px,4vw,44px)/1.25 "Playfair Display",serif;max-width:900px;margin:auto}.statement strong{color:var(--rose);font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:38px}.tile{background:#ffffff08;border:1px solid #ffffff17;border-radius:20px;padding:25px;min-height:190px}.tile .big{font:600 46px "Playfair Display";color:var(--rose);display:block;margin-bottom:8px}.tile p{margin:0;color:var(--muted);font-size:14px}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:42px;align-items:stretch}.plan{background:linear-gradient(155deg,#2a2231,#201a26);border:1px solid var(--line);border-radius:24px;padding:27px;position:relative;overflow:hidden;display:flex;flex-direction:column;transition:.35s}.plan:hover{transform:translateY(-8px);border-color:var(--rose);box-shadow:0 25px 60px #0005}.plan.featured{border-color:var(--rose);background:linear-gradient(155deg,#493143,#251e2b)}.plan .num{font-size:11px;color:var(--gold);letter-spacing:.2em}.plan h3{font-size:29px;margin:14px 0 8px}.plan .desc{font-size:14px;color:var(--muted);min-height:68px}.price{font:600 38px "Playfair Display";color:var(--rose);margin:18px 0 2px}.price small{font:400 12px "DM Sans";color:var(--muted)}.plan ul{list-style:none;padding:0;margin:18px 0 24px}.plan li{padding:9px 0;border-bottom:1px solid #ffffff12;font-size:14px;color:#e8dfe7}.plan li:before{content:"✦";color:var(--rose);margin-right:10px}.plan .btn{margin-top:auto}.pill{position:absolute;top:17px;right:17px;background:var(--gold);color:#211923;border-radius:30px;padding:5px 10px;font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.detail{padding:105px 6vw}.detailhead{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:35px}.detailhead .intro{max-width:500px}.detailgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}.visual{min-height:420px;border-radius:26px;overflow:hidden;position:relative;background:linear-gradient(0deg,#1b1420aa,#1b142000),url("https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1200&q=85") center/cover}.visual:after{content:"HEAVEN SPA";position:absolute;bottom:25px;left:25px;letter-spacing:.3em;font-size:12px}.points{display:grid;gap:13px}.point{padding:18px 20px;background:#ffffff08;border:1px solid #ffffff15;border-radius:15px}.point b{display:block;color:var(--rose);font-size:13px;letter-spacing:.05em}.point span{font-size:14px;color:var(--muted)}
+.refs{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.refs a{color:var(--rose);border:1px solid #e8a9bb66;padding:10px 14px;border-radius:30px;text-decoration:none;font-size:12px}.refs a:hover{background:#e8a9bb18}
+.metric-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:30px 0}.metric{background:#ffffff08;border-radius:16px;padding:20px;text-align:center;border:1px solid #ffffff12}.metric strong{display:block;font:600 clamp(28px,4vw,44px) "Playfair Display";color:var(--rose)}.metric span{font-size:11px;color:var(--muted)}
+.note{border-left:3px solid var(--gold);padding:16px 20px;background:#d8c19b12;color:var(--muted);font-size:13px;border-radius:0 12px 12px 0;margin-top:20px}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:35px}.faq article{border:1px solid #ffffff18;border-radius:16px;padding:22px}.faq p{font-size:14px;color:var(--muted);margin:0}
+.cta{background:linear-gradient(130deg,#493143,#211b28);text-align:center;border-top:1px solid #ffffff15}.cta h2{max-width:760px;margin:15px auto 20px}.cta p{color:var(--muted);max-width:620px;margin:0 auto 28px}
+footer{text-align:center;padding:30px;color:#9f8f9e;font-size:11px;letter-spacing:.1em}
+@media(max-width:850px){nav .links{display:none}.plans{grid-template-columns:1fr}.plan .desc{min-height:0}.grid{grid-template-columns:1fr 1fr}.detailgrid{grid-template-columns:1fr}.visual{min-height:300px}.detailhead{display:block}.faq{grid-template-columns:1fr}}
+@media(max-width:560px){section,.detail{padding:85px 6vw}.hero{background-attachment:scroll}.grid{grid-template-columns:1fr}.metric-row{grid-template-columns:1fr}.hero h1{font-size:56px}.plan{padding:23px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal,.zoom{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<div id="progress"><span></span></div>
+<nav><div class="brand">VISUAL <b>SKY VERSE</b></div><div class="links"><a href="#enfoque">ESTRATEGIA</a><a href="#planes">PLANES</a><a href="#plan3">STORYTELLING + GOOGLE</a></div></nav>
+<main>
+<section class="hero" id="inicio"><div class="wrap">
+<div class="kicker reveal">Propuesta de contenido digital · Diciembre 2026</div>
+<h1 class="reveal">Una experiencia<br>que se <em>cuenta.</em></h1>
+<p class="reveal">Hagamos que Heaven Spa no solo se vea bien en redes: que despierte curiosidad, transmita confianza y convierta las ganas de cuidarse en nuevas visitas.</p>
+<a class="btn reveal" href="#planes">Descubrir los planes</a><a class="btn ghost reveal" href="#enfoque">Ver la estrategia</a>
+<div class="scrollhint reveal">Desliza para descubrir ↓</div></div></section>
+<section id="enfoque"><div class="wrap center">
+<div class="section-no reveal">01 / El objetivo</div><h2 class="reveal">No se trata de publicar por publicar.<br><em>Se trata de conectar.</em></h2>
+<p class="intro reveal">Durante lo que queda de diciembre, construiremos una presencia más activa y atractiva alrededor de la experiencia Heaven Spa: contenido visual que detenga el scroll, piezas útiles que comuniquen sus servicios e historias que acerquen la marca a las personas.</p>
+<div class="grid">
+<div class="tile reveal"><span class="big zoom">01</span><h3>Captar atención</h3><p>Videos breves con una idea clara, un gancho inicial y una estética que invite a mirar.</p></div>
+<div class="tile reveal"><span class="big zoom">02</span><h3>Generar confianza</h3><p>Flyers e historias para explicar, recordar y mantener activa la conversación con la comunidad.</p></div>
+<div class="tile reveal"><span class="big zoom">03</span><h3>Convertir interés</h3><p>Mostrar procesos y experiencias reales para facilitar que una persona dé el siguiente paso.</p></div>
+</div></div></section>
+<div class="statement"><p class="reveal">La gente no solo quiere saber qué servicio ofreces. Quiere imaginar <strong>cómo se va a sentir</strong> cuando lo viva.</p></div>
+<section id="planes"><div class="wrap">
+<div class="section-no reveal">02 / Tres caminos posibles</div><h2 class="reveal">Elige cómo quieres<br><em>hacerte notar.</em></h2>
+<p class="intro reveal">Los tres planes están pensados para el periodo restante de diciembre. El presupuesto de referencia es de hasta $1.000.000 COP.</p>
+<div class="plans">
+<article class="plan reveal"><div class="num">PLAN 01 · VISIBILIDAD</div><h3>Impulso visual</h3><p class="desc">Una pieza audiovisual principal, acompañada de contenido gráfico y presencia diaria en historias.</p><div class="price">$650.000 <small>COP · periodo restante de diciembre</small></div><ul><li>1 video vertical para Instagram Reels.</li><li>5 flyers para comunicar servicios, beneficios o promociones.</li><li>2 historias diarias: hasta 30 durante 15 días.</li><li>Historias con material existente del perfil y piezas nuevas.</li><li>Concepto, edición y adaptación visual del contenido.</li></ul><a class="btn" href="#plan1">Ver detalle del plan</a></article>
+<article class="plan featured reveal"><span class="pill">Más contenido</span><div class="num">PLAN 02 · CONSTANCIA</div><h3>Presencia activa</h3><p class="desc">Más oportunidades de alcance con tres videos y distribución de contenido entre Instagram y TikTok.</p><div class="price">$900.000 <small>COP · periodo restante de diciembre</small></div><ul><li>3 videos verticales para Reels.</li><li>Adaptación y publicación en TikTok.</li><li>5 flyers para comunicar servicios y promociones.</li><li>2 historias diarias: hasta 30 durante 15 días.</li><li>Contenido gráfico y audiovisual coordinado.</li></ul><a class="btn" href="#plan2">Ver detalle del plan</a></article>
+<article class="plan reveal"><div class="num">PLAN 03 · CONEXIÓN</div><h3>Historias que atraen</h3><p class="desc">Una historia real que muestre el lado humano de Heaven Spa y una base de visibilidad local en Google.</p><div class="price">$1.000.000 <small>COP · periodo restante de diciembre</small></div><ul><li>1 Reel tipo storytelling con experiencia y procesos reales.</li><li>Guion narrativo con gancho y desarrollo.</li><li>Optimización inicial de presencia en Google Business Profile / Maps.</li><li>2 historias diarias: hasta 30 durante 15 días.</li><li>Orientación para fortalecer la visibilidad orgánica local.</li></ul><a class="btn" href="#plan3">Ver detalle del plan</a></article>
+</div>
+<p class="note reveal">Los valores son una propuesta de distribución del presupuesto, no incluyen inversión publicitaria (pauta). La cantidad de historias se calcula sobre 15 días restantes desde el 17 hasta el 31 de diciembre de 2026, sujeto a aprobación y entrega oportuna de materiales.</p>
+</div></section>
+<section class="detail" id="plan1"><div class="wrap">
+<div class="detailhead"><div><div class="section-no reveal">03 / Plan 01 · $650.000 COP</div><h2 class="reveal">Impulso <em>visual.</em></h2></div><p class="intro reveal">Una pieza central para llamar la atención y una línea constante de comunicación para mantener a Heaven Spa presente.</p></div>
+<div class="detailgrid"><div class="visual reveal" style="background-image:linear-gradient(0deg,#1b1420aa,#1b142000),url('https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=85')"></div><div class="points">
+<div class="point reveal"><b>01 VIDEO PRINCIPAL</b><span>Un Reel vertical con ritmo, planos atractivos y una idea pensada para presentar la experiencia o un servicio de Heaven Spa.</span><div class="refs"><a href="https://www.instagram.com/p/DdlqutotfEp/" target="_blank" rel="noopener">Ver referencia 1 ↗</a><a href="https://www.instagram.com/reels/DcGVBjGugTT/" target="_blank" rel="noopener">Ver referencia 2 ↗</a></div></div>
+<div class="point reveal"><b>02 · CINCO FLYERS</b><span>Cinco piezas gráficas para destacar servicios, beneficios, promociones o llamados a reservar.</span><div class="refs"><a href="https://www.instagram.com/p/DfAOU7WHADN/?img_index=1" target="_blank" rel="noopener">Ver referencia de flyers ↗</a></div></div>
+<div class="point reveal"><b>03 · HISTORIAS DIARIAS</b><span>Dos historias al día, combinando material que Heaven Spa ya tiene publicado con contenido nuevo creado para el periodo.</span></div>
+</div></div>
+<div class="metric-row"><div class="metric zoom"><strong>500</strong><span>visualizaciones orgánicas como meta orientativa del video</span></div><div class="metric zoom"><strong>50–60%</strong><span>estimación de potencial de respuesta con pauta</span></div><div class="metric zoom"><strong>5 + 30</strong><span>flyers + historias estimadas para el periodo</span></div></div>
+<p class="note reveal">Las 500 visualizaciones son una meta de referencia, no una garantía. El rango del 50–60 % es una estimación comercial de potencial de desempeño con pauta, no una tasa estadística ni una promesa de resultados. La inversión publicitaria se define aparte.</p>
+</div></section>
+<div class="statement"><p class="reveal">Más formatos significan más oportunidades para que una persona descubra <strong>por qué elegir Heaven Spa.</strong></p></div>
+<section class="detail" id="plan2"><div class="wrap">
+<div class="detailhead"><div><div class="section-no reveal">04 / Plan 02 · $900.000 COP</div><h2 class="reveal">Presencia <em>activa.</em></h2></div><p class="intro reveal">Tres videos para probar distintos enfoques creativos y mantener una presencia audiovisual más frecuente en Instagram y TikTok.</p></div>
+<div class="detailgrid"><div class="visual reveal" style="background-image:linear-gradient(0deg,#1b1420aa,#1b142000),url('https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=1200&q=85')"></div><div class="points">
+<div class="point reveal"><b>01 · TRES VIDEOS VERTICALES</b><span>Producción y edición de tres Reels con enfoques diferentes: experiencia, presentación de servicio y contenido atractivo para descubrimiento.</span><div class="refs"><a href="https://www.instagram.com/p/DgbAobqSurK/" target="_blank" rel="noopener">Ver referencia 1 ↗</a><a href="https://www.instagram.com/p/DOKF1iDDg6S/" target="_blank" rel="noopener">Ver referencia 2 ↗</a></div></div>
+<div class="point reveal"><b>02 · INSTAGRAM + TIKTOK</b><span>Adaptación de los videos para ambas plataformas, cuidando encuadre, duración y presentación.</span></div>
+<div class="point reveal"><b>03 · CINCO FLYERS + HISTORIAS</b><span>Cinco flyers y dos historias diarias, hasta 30 en el periodo estimado, usando material existente y piezas nuevas.</span><div class="refs"><a href="https://www.instagram.com/p/DfAOU7WHADN/?img_index=1" target="_blank" rel="noopener">Ver referencia de flyers ↗</a></div></div>
+</div></div>
+<div class="metric-row"><div class="metric zoom"><strong>3</strong><span>videos verticales</span></div><div class="metric zoom"><strong>2</strong><span>plataformas: Instagram y TikTok</span></div><div class="metric zoom"><strong>5 + 30</strong><span>flyers + historias estimadas</span></div></div>
+<p class="note reveal">El alcance depende de la respuesta de la audiencia, la frecuencia de publicación y la calidad de los materiales. No se garantizan visualizaciones, seguidores ni ventas.</p>
+</div></section>
+<section class="detail" id="plan3"><div class="wrap">
+<div class="detailhead"><div><div class="section-no reveal">05 / Plan 03 · $1.000.000 COP</div><h2 class="reveal">Historias que <em>atraen.</em></h2></div><p class="intro reveal">Una propuesta que convierte los procesos reales del spa en una historia que despierta curiosidad y acerca a nuevos clientes.</p></div>
+<div class="detailgrid"><div class="visual reveal" style="background-image:linear-gradient(0deg,#1b1420aa,#1b142000),url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=85')"></div><div class="points">
+<div class="point reveal"><b>01 · REEL TIPO STORYTELLING</b><span>Una historia construida alrededor de la experiencia de un cliente: gancho inicial, contexto, proceso y resultado/experiencia. La intención es mostrar deliberadamente lo que ocurre dentro de Heaven Spa y generar interés por conocer más.</span></div>
+<div class="point reveal"><b>02 · DOS HISTORIAS DIARIAS</b><span>Hasta 30 historias durante los 15 días estimados, mezclando contenido existente y nuevo.</span></div>
+<div class="point reveal"><b>03 · PRESENCIA EN GOOGLE MAPS</b><span>Revisión y optimización inicial de la ficha de Google Business Profile: información del negocio, categoría, descripción, contacto, ubicación, horarios, fotografías y enlaces disponibles.</span></div>
+</div></div>
+<div class="metric-row"><div class="metric zoom"><strong>80–90%</strong><span>potencial creativo estimado de retención / interés, no garantizado</span></div><div class="metric zoom"><strong>Google</strong><span>optimización inicial de presencia local</span></div><div class="metric zoom"><strong>Orgánico</strong><span>trabajo progresivo según búsquedas locales</span></div></div>
+<p class="note reveal">El rango del 80–90 % expresa una expectativa creativa sobre el potencial del formato narrativo, no una tasa comprobada de retención, captación o conversión. El posicionamiento en Google Maps no es inmediato ni puede garantizarse: depende de la relevancia, distancia, notoriedad, competencia, búsquedas y validaciones de Google. El plan contempla optimización inicial, no una posición específica.</p>
+</div></section>
+<section><div class="wrap">
+<div class="section-no reveal">06 / Comparación rápida</div><h2 class="reveal">Tres enfoques.<br><em>Un mismo objetivo.</em></h2>
+<div style="overflow-x:auto;margin-top:30px" class="reveal"><table style="width:100%;border-collapse:collapse;min-width:650px;font-size:14px"><thead><tr style="color:var(--rose);text-align:left"><th style="padding:15px;border-bottom:1px solid var(--line)">Incluye</th><th style="padding:15px;border-bottom:1px solid var(--line)">Impulso visual</th><th style="padding:15px;border-bottom:1px solid var(--line)">Presencia activa</th><th style="padding:15px;border-bottom:1px solid var(--line)">Historias que atraen</th></tr></thead><tbody>
+<tr><td style="padding:14px;border-bottom:1px solid #ffffff18">Videos</td><td style="padding:14px;border-bottom:1px solid #ffffff18">1</td><td style="padding:14px;border-bottom:1px solid #ffffff18">3</td><td style="padding:14px;border-bottom:1px solid #ffffff18">1 storytelling</td></tr>
+<tr><td style="padding:14px;border-bottom:1px solid #ffffff18">Flyers</td><td style="padding:14px;border-bottom:1px solid #ffffff18">5</td><td style="padding:14px;border-bottom:1px solid #ffffff18">5</td><td style="padding:14px;border-bottom:1px solid #ffffff18">—</td></tr>
+<tr><td style="padding:14px;border-bottom:1px solid #ffffff18">Historias diarias</td><td style="padding:14px;border-bottom:1px solid #ffffff18">2</td><td style="padding:14px;border-bottom:1px solid #ffffff18">2</td><td style="padding:14px;border-bottom:1px solid #ffffff18">2</td></tr>
+<tr><td style="padding:14px;border-bottom:1px solid #ffffff18">TikTok</td><td style="padding:14px;border-bottom:1px solid #ffffff18">—</td><td style="padding:14px;border-bottom:1px solid #ffffff18">Sí</td><td style="padding:14px;border-bottom:1px solid #ffffff18">Opcional según alcance acordado</td></tr>
+<tr><td style="padding:14px;border-bottom:1px solid #ffffff18">Google Maps</td><td style="padding:14px;border-bottom:1px solid #ffffff18">—</td><td style="padding:14px;border-bottom:1px solid #ffffff18">—</td><td style="padding:14px;border-bottom:1px solid #ffffff18">Optimización inicial</td></tr>
+<tr><td style="padding:14px;font-weight:700">Inversión</td><td style="padding:14px;color:var(--rose)">$650.000</td><td style="padding:14px;color:var(--rose)">$900.000</td><td style="padding:14px;color:var(--rose)">$1.000.000</td></tr>
+</tbody></table></div>
+<div class="faq">
+<article class="reveal"><h3>¿La pauta está incluida?</h3><p>No. La inversión en anuncios se paga directamente a la plataforma y se define según el objetivo y el público.</p></article>
+<article class="reveal"><h3>¿Qué necesita Heaven Spa?</h3><p>Acceso o acompañamiento para las cuentas, información de servicios, disponibilidad para grabar y autorización de imagen de las personas que aparezcan.</p></article>
+<article class="reveal"><h3>¿Cómo se organizan las historias?</h3><p>Dos historias al día durante el periodo acordado, alternando contenido del perfil y material creado para la campaña.</p></article>
+<article class="reveal"><h3>¿Se garantizan resultados?</h3><p>No. La propuesta define entregables y objetivos orientativos. El rendimiento depende de variables creativas, comerciales y de plataforma.</p></article>
+</div></div></section>
+<section class="cta"><div class="wrap"><div class="section-no reveal">Visual Sky Verse · Creatividad sin límites</div><h2 class="reveal">Hagamos que Heaven Spa sea una experiencia que la gente <em>quiera descubrir.</em></h2><p class="reveal">El siguiente paso es elegir el plan, definir el enfoque de contenido y coordinar la primera jornada de producción.</p><a class="btn reveal" href="https://www.instagram.com/" target="_blank" rel="noopener">Hablemos del proyecto ↗</a></div></section>
+</main>
+<footer>PROPUESTA COMERCIAL · HEAVEN SPA · DICIEMBRE 2026<br>VISUAL SKY VERSE — CREATIVIDAD SIN LÍMITES</footer>
+<script>
+const progress=document.querySelector('#progress span');
+const update=()=>{const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%'};
+addEventListener('scroll',update,{passive:true});update();
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.13,rootMargin:'0px 0px -35px 0px'});
+document.querySelectorAll('.reveal,.zoom').forEach(el=>observer.observe(el));
+</script>
+</body></html>
